@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "douyin-fetcher"
+version = "0.1.0"
+description = "Standalone Douyin video fetcher"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "playwright>=1.40.0",
+  "pyyaml>=6.0",
+]
+
+[project.scripts]
+douyin-fetcher = "douyin_fetcher.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
